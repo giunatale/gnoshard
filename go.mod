@@ -6,8 +6,8 @@ replace (
 	cosmossdk.io/x/evidence => github.com/atomone-hub/cosmos-sdk/x/evidence v0.1.2-0.20261112114214-e606aa2b81b1
 	cosmossdk.io/x/upgrade => github.com/atomone-hub/cosmos-sdk/x/upgrade v0.1.5-atomone.1.0.20251218143825-cbb67818e94a
 	// The VAAS modules from the pre-mvp integration branch, until a release.
-	github.com/allinbits/vaas => github.com/giunatale/vaas v0.0.0-20261201143308-08c22ead4b93
-	github.com/allinbits/vaas/app => github.com/giunatale/vaas/app v0.0.0-20261201143308-08c22ead4b93
+	github.com/allinbits/vaas => github.com/giunatale/vaas v0.0.0-20261207100946-9567fa43a2d7
+	github.com/allinbits/vaas/app => github.com/giunatale/vaas/app v0.0.0-20261207100946-9567fa43a2d7
 	github.com/bytedance/sonic => github.com/bytedance/sonic v1.15.0
 	// Pinned to atomone-hub/atomone-sdk main (e606aa2, 2026-11-12). That head
 	// carries everything in v0.500.6 plus the pre-rotation staking hook (#137),
@@ -38,7 +38,7 @@ require (
 	cosmossdk.io/x/upgrade v0.2.0
 	github.com/allinbits/vaas v0.0.0-00010101000000-000000000000
 	github.com/allinbits/vaas/app v0.0.0-00010101000000-000000000000
-	github.com/cometbft/cometbft v0.38.25
+	github.com/cometbft/cometbft v0.38.27
 	github.com/cosmos/cosmos-db v1.1.3
 	github.com/cosmos/cosmos-sdk v0.500.0
 	github.com/cosmos/gogoproto v1.7.2
@@ -105,6 +105,7 @@ require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/chzyer/readline v1.5.1 // indirect
+	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/cloudwego/base64x v0.1.6 // indirect
 	github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 // indirect
 	github.com/cockroachdb/apd/v3 v3.2.1 // indirect
